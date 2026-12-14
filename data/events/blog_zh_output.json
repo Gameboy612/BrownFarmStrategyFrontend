@@ -1,6 +1,41 @@
 {
   "source_url": "https://forum.gamer.com.tw/B.php?bsn=29387",
   "screen_name": "bahamut-forum",
-  "fetched_at": "2026-12-13T11:45:45.333850+00:00",
-  "events": []
+  "fetched_at": "2026-12-14T12:32:04.930245+00:00",
+  "events": [
+    {
+      "id": "https://forum.gamer.com.tw/C.php?bsn=29387&snA=3726&tnum=1-sec3",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=29387&snA=3726&tnum=1",
+      "title": "【情報】「卡娜赫拉的小動物與冬季」列車載貨獎勵活動2026 年 12 月 17 日（四）10 : 00～12 月 24 日（四）09 : 59",
+      "text": "在列車旁的廣場即將出現禮物袋，完成貨物裝載並讓列車出發，點擊活動禮物袋就有機會得到「卡娜赫拉的小動物」合作的限定道具！",
+      "start_time": "2026-12-17T10:00:00+08:00",
+      "end_time": "2026-12-24T09:59:00+08:00",
+      "media_urls": [
+        {
+          "src": "/images/events/event_4d6607e091eac6e5.png",
+          "alt": "",
+          "original_src": "https://p2.bahamut.com.tw/FORUM/thread_thumbnail/29387/0000003726.PNG",
+          "processed": "cropped"
+        }
+      ],
+      "source": "linegame-blog"
+    },
+    {
+      "id": "https://forum.gamer.com.tw/C.php?bsn=29387&snA=3727&tnum=1-sec2",
+      "url": "https://forum.gamer.com.tw/C.php?bsn=29387&snA=3727&tnum=1",
+      "title": "【情報】「卡娜赫拉的小動物與冬季」美好回憶活動登場!2026 年 12 月 24 日（四）10 : 00～12 月 31 日（四）09 : 59",
+      "text": "",
+      "start_time": "2026-12-24T10:00:00+08:00",
+      "end_time": "2026-12-31T09:59:00+08:00",
+      "media_urls": [
+        {
+          "src": "/images/events/event_c2c590b0919b18dd.png",
+          "alt": "",
+          "original_src": "https://p2.bahamut.com.tw/B/2KU/58/7e369974c5e7b83231e35476d821b365.PNG",
+          "processed": "cropped"
+        }
+      ],
+      "source": "linegame-blog"
+    }
+  ]
 }
